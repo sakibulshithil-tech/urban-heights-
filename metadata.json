@@ -1,0 +1,6 @@
+{
+  "name": "Urban Heights",
+  "description": "Urban Heights — Premium Enterprise Hybrid E-Commerce Marketplace for luxury fashion with Bangladesh & International payment gateways, multi-vendor seller hubs, and AI-powered shopping features.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
